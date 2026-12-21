@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797889101769,
+      "tag": "0000_sticky_nuke",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797892161959,
+      "tag": "0001_book_categories",
+      "breakpoints": true
+    }
+  ]
+}

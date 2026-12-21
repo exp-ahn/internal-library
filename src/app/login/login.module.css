@@ -1,0 +1,51 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100dvh;
+}
+.intro {
+  display: grid;
+  gap: 3rem;
+  align-content: center;
+  padding: clamp(2rem, 8vw, 7rem);
+  background: #184537;
+  color: #fffef9;
+}
+.intro :global(.wordmark) {
+  color: inherit;
+}
+.intro :global(.mark) {
+  color: #184537;
+  background: #e9efe3;
+}
+.intro h1 {
+  font-family: Georgia, 'AppleMyungjo', 'Batang', serif;
+  font-size: clamp(2.6rem, 6vw, 5.5rem);
+}
+.intro p {
+  color: #d7e6db;
+}
+.form {
+  display: grid;
+  place-items: center;
+  padding: clamp(2rem, 7vw, 6rem);
+}
+.form > div {
+  width: min(100%, 360px);
+}
+.form h2 {
+  font-size: 2rem;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .intro {
+    gap: 1.6rem;
+  }
+  .form {
+    place-items: start;
+  }
+}
